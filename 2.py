@@ -1,13 +1,4 @@
 import os
-import subprocess
-import sys
-TM_PYTHON = r"C:\Users\rarei\tm-env\Scripts\python.exe"
-if os.path.normcase(sys.executable) != os.path.normcase(TM_PYTHON):
-    # Started with the wrong Python (e.g. VS Code's play button): restart with the right one
-    sys.exit(subprocess.call([TM_PYTHON, os.path.abspath(__file__)]))
-
-
-import os
 import cv2
 import numpy as np
 from keras.models import load_model
